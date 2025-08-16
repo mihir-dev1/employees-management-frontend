@@ -1,0 +1,31 @@
+<div class="container py-5">
+  <div class="col ml-auto text-right">
+    <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#exampleModal" routerLink="">
+      <!-- <i class="fa fa-arrow"></i> Back -->
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"/>
+</svg> Back to Employee List
+    </button>
+  </div>
+  <div class="row">
+  @if (employee) {
+  <div class="col-md-12">
+    <div class="card p-4">
+      <div class="card-body">
+        <h1 class="card-title">{{ employee.name }}</h1>
+        <h2 class="card-subtitle mb-2">${{ employee.salary }}</h2>
+        <h3 class="card-subtitle mb-2 text-muted">{{ employee.position }}</h3>
+        <!-- <span class="badge badge-success"></span> -->
+        <span class="badge rounded-pill bg-success">{{ employee.department }}</span>
+        <hr>
+        <p> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Rem, explicabo dolores? Quos, quo unde nemo distinctio eum beatae excepturi et? Laboriosam accusantium enim, iste soluta doloremque modi deleniti quasi reiciendis. </p>
+        <!-- <button type="button" class="btn btn-sm btn-outline-primary" (click)="editEmployee(item)" data-bs-toggle="modal"
+          data-bs-target="#exampleModal">Edit</button>
+        <button type="button" class="btn btn-sm btn-outline-danger mx-2" (click)="deleteEmployee(item)">Delete</button> -->
+      </div>
+    </div>
+  </div>
+  }
+</div>
+
+</div>
